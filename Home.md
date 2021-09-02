@@ -6,3 +6,5 @@ Before hopping in, take a look at my project [README](https://github.com/vtfox3/
 
 2. My second idea for a capstone project would preferably be something to do with cyber security awareness in the general populus
 ## Design Projects
+
+_These two ideas can be combined - document the work I do for the company I'm at and use the lessons learned there to create cybersecurity awareness for other small businesses_
