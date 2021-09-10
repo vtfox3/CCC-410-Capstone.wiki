@@ -3,6 +3,5 @@ All citations via Zotero
 |  | Citations |
 | --- | --- |
 | 1 | 1. Hacker Reconnaissance of a Hospital Network. learning.oreilly.com, https://learning.oreilly.com/library/view/cybersecurity-for-hospitals/9781484221556/A426772_1_En_1_Chapter.html. Accessed 10 Sept. 2021. |
-| 2 | Chapter 1 Log Analysis: Overall Issues. learning.oreilly.com, https://learning.oreilly.com/library/view/security-log-management/1597490423/chapter-06.html. Accessed 10 Sept. 2021.
- |
-| 3 |  |
+| 2 | Chapter 1 Log Analysis: Overall Issues. learning.oreilly.com, https://learning.oreilly.com/library/view/security-log-management/1597490423/chapter-06.html. Accessed 10 Sept. 2021.|
+| 3 | Grillenmeier, Guido. “Now's the Time to Rethink Active Directory Security.” Network Security, vol. 2021, no. 7, 2021, pp. 13–16., doi:10.1016/s1353-4858(21)00076-3.  |
