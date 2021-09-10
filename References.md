@@ -1,5 +1,5 @@
 
-
+All citations via Zotero
 |  | Citations |
 | --- | --- |
 | 1 | 1. Hacker Reconnaissance of a Hospital Network. learning.oreilly.com, https://learning.oreilly.com/library/view/cybersecurity-for-hospitals/9781484221556/A426772_1_En_1_Chapter.html. Accessed 10 Sept. 2021. |
