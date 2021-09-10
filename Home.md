@@ -1,6 +1,8 @@
 # Welcome to James Fox's Capstone wiki!
 Before hopping in, take a look at my project [README](https://github.com/vtfox3/CCC-410-Capstone/blob/47d886b3afe02dd96a9f19d87fcbc8a348f6ae00/README.md)
 
+[[References]]
+
 ## Capstone Topic Ideas
 1. I've been doing some contracting work for a medical insurance company in Essex VT. I talked with Joe Eastman and he said I could use the work I'm doing there as a baseline for my capstone. I'm taking baby steps with my work, but for reference, the company handles HIPAA information and had some glaring physical vulnerabilities on-site, as well as some password management and security issues. These issues are super important in general, but even more important for the company in question in the case of an audit, or worse, a security breach and information leak. 
 
