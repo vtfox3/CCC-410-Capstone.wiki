@@ -11,3 +11,4 @@ Before hopping in, take a look at my project [README](https://github.com/vtfox3/
 _These two ideas can be combined - document the work I do for the company I'm at and use the lessons learned there to create cybersecurity awareness for other small businesses_
 
 ## Design Projects
+
