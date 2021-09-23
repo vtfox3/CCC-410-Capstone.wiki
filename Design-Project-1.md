@@ -2,7 +2,7 @@
 
 For my design project 1, I hope to configure the MBSVT network within a virtual instance in order to beta test implementations beforehand, mitigating the risk of causing harm to the network when done in real life. This will involve adding a server 16 machine running active directory to allow for better user management than what is currently in use. After that is working, introducing a dedicated log machine and allow for the automatic backup of vital files. 
 
-**Requirements:**
+**Requirements:**  
 Access to vcenter vms running the required versions of windows 
 
 Project seeks to:
