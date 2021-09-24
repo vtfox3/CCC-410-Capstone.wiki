@@ -9,6 +9,7 @@ Project seeks to:
 1) Recreate network within a virtual instance and implement active directory and other tools in order to demonstrate better user management techniques
 2) Configure a log machine that works with windows 
 3) Main shared drives used within the office should be able to auto-backup to secure cloud server
+4) Plan and test threat assessment techniques that I can use in the real world in order to provide a comprehensive breakdown of the good/bad and what can be done to improve security
 ---
 ### Project documentation:
 *
