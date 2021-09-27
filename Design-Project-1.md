@@ -4,7 +4,7 @@ For my design project 1, I hope to configure the MBSVT network within a virtual 
 
 **Requirements:**  
 * Access to vcenter vms running the required versions of windows   
-* (2 Windows 10 machines, 1 Windows Server 16 machine, and a firewall - preferably vyos as this is what I'm most comfortable with even though their fw is a 3rd party config)
+* **(2 Windows 10 machines, 1 Windows Server 16 machine, and a firewall - preferably vyos as this is what I'm most comfortable with even though their fw is a 3rd party config)**
 
 Project seeks to:
 1) Recreate network within a virtual instance and implement active directory and other tools in order to demonstrate better user management techniques
