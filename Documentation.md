@@ -1,0 +1,10 @@
+## Lastpass business configuration:
+* Exported all old passwords from old Lastpass account as .csv 
+* Imported .csv files into LP business account. Many of these passwords were reused, so new passwords were randomly generated
+* Enabled Multifactor Authentication for admin account
+* Set up MFA for other user accounts
+
+## Windows configurations:
+* Disabled the ability for users to save passwords in windows and chrome
+* 
+*
