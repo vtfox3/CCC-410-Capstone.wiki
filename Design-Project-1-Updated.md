@@ -7,8 +7,8 @@ The goal of this project is to update the password policy implemented at MBS.
 
 --- 
 
-[[Documentation]]
+## [[Documentation]]
 
 ---
 
-[[Issues]]
+## [[Issues]]
