@@ -1,1 +1,3 @@
-The main issues I ran into was the amount of time it took to implement some of these changes, as all 8 workstations are locally controlled. My original plan had been to build a test environment to test out AD, but I ended up deciding implementing these password policy changes in the office for real would be more productive. 
+The main issues I ran into was the amount of time it took to implement some of these changes, as all 8 workstations are locally controlled. My original plan had been to build a test environment to test out AD, but I ended up deciding implementing these password policy changes in the office for real would be more productive.   
+  
+When it came to configuring LP business, there isn't much online documentation for how to go about setting up users or any of the deeper settings for this. 
