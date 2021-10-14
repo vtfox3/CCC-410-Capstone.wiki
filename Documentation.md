@@ -7,4 +7,5 @@
 ## Windows configurations:
 * Disabled the ability for users to save passwords in windows and also in chrome
 * Intended to force local password reset every 90 days, but Windows 10 Pro doesn't support this natively without AD
+* Configured MFA on microsoft + 365 accounts associated with users
 
