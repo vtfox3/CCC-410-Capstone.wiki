@@ -12,5 +12,13 @@ _These two ideas can be combined - document the work I do for the company I'm at
 
 ## Design Projects
 [[Design Project 1]]  
+
+---
+
 [[Design Project 1 Updated]]  
+
+---
+
 [[Design Project 2]]
+
+---
