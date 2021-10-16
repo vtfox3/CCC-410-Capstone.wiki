@@ -11,7 +11,7 @@ The goal of this project is to demonstrate implementation of Active Directory an
 
 ---
 
-## [[]]
+## [Documentation](https://github.com/vtfox3/CCC-410-Capstone/milestone/2)
 
 ---
 
