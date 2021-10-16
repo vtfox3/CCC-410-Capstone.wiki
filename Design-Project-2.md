@@ -11,7 +11,7 @@ The goal of this project is to demonstrate implementation of Active Directory an
 
 ---
 
-## [Issues]()
+## [[Issues in project 2]]
 
 ---
 
