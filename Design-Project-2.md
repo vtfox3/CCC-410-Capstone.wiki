@@ -11,7 +11,7 @@ The goal of this project is to demonstrate implementation of Active Directory an
 
 ---
 
-## [[Project 2 Documentation]]
+## [[Project 2 Issues]]
 
 ---
 
