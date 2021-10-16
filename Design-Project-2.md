@@ -1,9 +1,9 @@
 ## Deliverable Statement:
-The goal of this project is to update the password policy implemented at MBS. 
+The goal of this project is to demonstrate implementation of Active Directory and other features within Server Manager
 ## Objectives:
-* implement a new password manager
-* enforce new windows passwords every 90 days
-* make a company-wide password policy that will increase security  
+* Set up 4 VM's within VCenter: 1 Server '16, 2 end users, and a firewall
+* Set up and join domain
+* 
 
 --- 
 
