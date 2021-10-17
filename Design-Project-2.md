@@ -1,10 +1,13 @@
 ## Deliverable Statement:
 The goal of this second project is to demonstrate implementation of Active Directory and other features within Server Manager. This will show how some of the administration functions are made easier when dealing with multiple users. 
 This is basically what I intended to do in my first design project, but due to personal VM issues I wasn't able to complete it and ended up changing the goal of that first project. 
+
+---
+
 ## Objectives:
 * Set up 4 VM's within VCenter: ONE Server '16, TWO end users, and a firewall
 * Set up and join domain
-* Create and show management of network based user groups 
+* Create and display management of network based user groups 
 
 --- 
 
