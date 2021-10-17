@@ -11,7 +11,7 @@ This is basically what I intended to do in my first design project, but due to p
 
 --- 
 
-## [[]]
+## [Milestones](https://github.com/vtfox3/CCC-410-Capstone/milestone/2)
 
 --
 
