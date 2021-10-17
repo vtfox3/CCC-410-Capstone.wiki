@@ -5,7 +5,7 @@ This is basically what I intended to do in my first design project, but due to p
 ---
 
 ## Objectives:
-* Set up 4 VM's within VCenter: ONE Server '16, TWO end users, and a firewall
+* Set up 4 VM's within VCenter: ONE Server '16, TWO end users, and ONE firewall
 * Set up and join domain
 * Create and display management of network based user groups 
 
