@@ -19,4 +19,4 @@ This is basically what I intended to do in my first design project, but due to p
 
 ---
 
-## [Miro]()
+## [Project 2 Miro]()
