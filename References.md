@@ -9,3 +9,4 @@ All citations via Zotero
 | 5 | https://support.logmeininc.com/lastpass/help/add-and-manage-enterprise-policies-lp080002 Add and Manage LastPass Admin Policies |
 | 6 | “Department of Homeland Security Information Sharing ...” How to Safeguard Personally Identifiable Information, May 2011, https://www.dhs.gov/xlibrary/assets/privacy/privacy_pia-dhswide-sar-update-20110808.pdf. |
 | 7 | Donovan, Fred, et al. “5 Ways Companies Can Protect Personally Identifiable Information.” Security Intelligence, 5 Feb. 2021, https://securityintelligence.com/articles/5-steps-to-protect-personally-identifiable-information/.  |
+| 8 | (OCR), Office for Civil Rights. “Summary of the HIPAA Privacy Rule.” HHS.gov, 27 July 2021, https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html. |
