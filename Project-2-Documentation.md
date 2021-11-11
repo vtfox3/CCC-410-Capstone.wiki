@@ -5,5 +5,7 @@
 configure
 show interfaces  
 
+del interfaces ethernet eth1 address dhcp
+set interfaces ethernet eth1 address 192.168.50.10/29
 ```
 the " _show interfaces_ " command should display something like [this](https://github.com/vtfox3/CCC-410-Capstone/blob/65562d90dde33ffe4623d2c1a47e85b0b79285ef/vyos%20interfaces)
