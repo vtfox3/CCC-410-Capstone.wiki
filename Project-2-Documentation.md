@@ -14,7 +14,7 @@ the " _show interfaces_ " command should display something like [this](https://g
 
 ## SRV01 - aka Windows Server
 * This machine is running the newer version of Windows Server (Server 2019). The first step when setting this up was to change the network adapter to the LAN network, then set the IP address on the 192.168.50.xx subnet. Since I set the address of the FW eth1 to xx.10, we have between xx.9 - xx.14 available on the subnet. 
-* IP address: 192.168.50.11
-* Netmask: 255.255.255.248
-* Default Gateway: 192.168.50.10
-* DNS: 192.168.50.10
+  * IP address: 192.168.50.11
+  * Netmask: 255.255.255.248
+  * Default Gateway: 192.168.50.10
+  * DNS: 192.168.50.10
