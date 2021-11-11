@@ -1,0 +1,2 @@
+## Firewall setup:
+* I'm using a VYOS firewall for this demonstration, ETH0 is WAN on the Champlain network, so this is configured w/ DHCP to pull an address from that network. ETH1 is LAN, and I set the address 192.168.50.10/29 (255.255.255.248). I chose this subnet as it allows for 8 addresses, as this is a small network I'm building. 
