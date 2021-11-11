@@ -6,4 +6,4 @@ configure
 show interfaces  
 
 ```
-_the "show interfaces_ command should display something like [this](https://github.com/vtfox3/CCC-410-Capstone/blob/65562d90dde33ffe4623d2c1a47e85b0b79285ef/vyos%20interfaces)
+the " _show interfaces_ " command should display something like [this](https://github.com/vtfox3/CCC-410-Capstone/blob/65562d90dde33ffe4623d2c1a47e85b0b79285ef/vyos%20interfaces)
