@@ -23,4 +23,8 @@ the " _show interfaces_ " command should display something like [this](https://g
 * Within Server Roles, select Active Directory Domain Services -> add features and check off active directory domain services
 * Choose restart destination server option, and select yes on confirmation dialogue
 * Now wait for the installation to finish :)
-* When it's complete, click the red flag in the top right of server manager and promote server to domain controller
+* When it's complete, click the flag with the yellow ! in the top right of server manager and promote server to domain controller
+  * Add new forest
+  * Root domain name: mbs.local
+  * DSRM password: (enter one)
+  * Click through the rest of the screens and Install. This will take a while. At the end of installation the machine will automatically reboot
