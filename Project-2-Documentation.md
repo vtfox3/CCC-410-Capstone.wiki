@@ -18,3 +18,8 @@ the " _show interfaces_ " command should display something like [this](https://g
   * Netmask: 255.255.255.248
   * Default Gateway: 192.168.50.10
   * DNS: 192.168.50.10
+### Setting up Active Directory (ADDS):
+* Open server manager: under manage menu --> select add roles and features
+* Within Server Roles, select Active Directory Domain Services -> add features and check off active directory domain services
+* Choose restart destination server option, and select yes on confirmation dialogue
+* Now wait for the installation to finish :)
