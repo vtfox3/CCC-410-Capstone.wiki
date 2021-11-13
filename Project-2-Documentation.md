@@ -63,4 +63,4 @@ the " _show interfaces_ " command should display something like [this](https://g
   * Root domain name: mbs.local
   * DSRM password: (enter one)
   * Click through the rest of the screens and Install. This will take a while. At the end of installation the machine will automatically reboot
-AND I've run into my [FIRST ISSUE]() [[Issues]]
+AND I've run into my [FIRST ISSUE]() -- as documented in [[Issues in Project 2]]
