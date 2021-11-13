@@ -63,4 +63,3 @@ the " _show interfaces_ " command should display something like [this](https://g
   * Root domain name: mbs.local
   * DSRM password: (enter one)
   * Click through the rest of the screens and Install. This will take a while. At the end of installation the machine will automatically reboot
-* When it reboots rename the machine to ADServer
