@@ -5,8 +5,41 @@
 configure
 show interfaces  
 
+## Addressing
+
 del interfaces ethernet eth1 address dhcp
 set interfaces ethernet eth1 address 192.168.50.10/29
+
+----------------
+
+## Zone policy
+
+set zone-policy zone WAN interface eth0
+set zone-policy zone LAN interface eth1
+
+-----------------
+
+## LAN to WAN
+
+set firewall name LAN-to-WAN default-action drop
+set firewall name LAN-to-WAN enable-default-log
+
+set firewall name LAN-to-WAN rule 1 action accept
+
+----------------
+
+## WAN to LAN
+
+set firewall name WAN-to-LAN default-action drop
+set firewall name WAN-to-LAN enable-default-log
+set firewall name WAN-to-LAN rule 1 action accept
+set firewall name WAN-to-LAN rule 1 state established enable
+
+set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+
+commit
+save
 ```
 the " _show interfaces_ " command should display something like [this](https://github.com/vtfox3/CCC-410-Capstone/blob/65562d90dde33ffe4623d2c1a47e85b0b79285ef/vyos%20interfaces)
 
