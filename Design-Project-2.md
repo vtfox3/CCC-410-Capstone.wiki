@@ -4,6 +4,11 @@ This is basically what I intended to do in my first design project, but due to p
 
 ---
 
+## References: 
+
+* [VYOS Firewalls](https://github.com/vtfox3/SEC-350-Network-Security-Controls/wiki/Lab-04----Network-Firewalls-1)
+* [Windows Server '16](https://github.com/vtfox3/tech-journal/wiki/WALKTHROUGH2)
+
 ## Objectives:
 * Set up 4 VM's within VCenter: ONE Server '16, TWO end users, and ONE firewall
 * Set up and join domain
