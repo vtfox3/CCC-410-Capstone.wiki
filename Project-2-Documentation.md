@@ -51,7 +51,7 @@ the " _show interfaces_ " command should display something like [this](https://g
   * Netmask: 255.255.255.248
   * Default Gateway: 192.168.50.10
   * DNS: 192.168.50.10
-* In Windows Settings --> about --> rename pc to "srv01-mbs"
+* In Windows Settings --> about --> rename pc to "srv01-mbs" (choose to reboot later, reboot will be necessary once ADDS is installed anyways)
 
 ### Setting up Active Directory (ADDS):
 * Open server manager: under manage menu --> select add roles and features
