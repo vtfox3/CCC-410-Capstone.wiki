@@ -26,6 +26,10 @@ set zone-policy zone LAN interface eth1
 
 -----------------
 
+## NAT rules
+
+
+
 ## LAN to WAN
 
 set firewall name LAN-to-WAN default-action drop
