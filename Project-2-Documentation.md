@@ -152,3 +152,4 @@ AND I've run into my [FIRST ISSUE](https://github.com/vtfox3/CCC-410-Capstone/is
 
 * Control Panel -> System and Security -> System -> computer name, domain, and workgroup settings "change settings"
 * change domain to member of mbs.local domain and **Sign in with the domain admin user account you created**
+WELCOME TO THE MBS.LOCAL DOMAIN!
