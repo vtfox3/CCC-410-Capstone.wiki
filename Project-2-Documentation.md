@@ -86,6 +86,7 @@ the " _show interfaces_ " command should display something like [this](https://g
 
 ## SRV01 - aka Windows Server
 * This machine is running the newer version of Windows Server (Server 2019). The first step when setting this up was to change the network adapter to the LAN network, then set the IP address on the 192.168.50.xx subnet. Since I set the address of the FW eth1 to xx.10, we have between xx.9 - xx.14 available on the subnet. 
+**Make sure to put SRV on LAN network adapter
   * IP address: 192.168.50.11
   * Netmask: 255.255.255.248
   * Default Gateway: 192.168.50.10
@@ -107,6 +108,7 @@ AND I've run into my [FIRST ISSUE](https://github.com/vtfox3/CCC-410-Capstone/is
 ---
 
 ## Setting up Workstations on MBS.local network
+**Make sure to put wks machines on LAN network adapter**
 * wks1-mbs:
   * IP: 192.168.50.12
   * Netmask: 255.255.255.248
