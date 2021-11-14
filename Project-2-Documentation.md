@@ -89,7 +89,7 @@ the " _show interfaces_ " command should display something like [this](https://g
   * IP address: 192.168.50.11
   * Netmask: 255.255.255.248
   * Default Gateway: 192.168.50.10
-  * DNS: 192.168.50.10
+  * DNS: 192.168.50.11
 * In Windows Settings --> about --> rename pc to "srv01-mbs" (choose to reboot later, reboot will be necessary once ADDS is installed anyways)
 
 ### Setting up Active Directory (ADDS):
@@ -103,3 +103,27 @@ the " _show interfaces_ " command should display something like [this](https://g
   * DSRM password: (enter one)
   * Click through the rest of the screens and Install. This will take a while. At the end of installation the machine will automatically reboot
 AND I've run into my [FIRST ISSUE](https://github.com/vtfox3/CCC-410-Capstone/issues/8#issuecomment-968175309) -- as documented in [[Issues in Project 2]]
+
+---
+
+## Setting up Workstations on MBS.local network
+* wks1-mbs:
+  * IP: 192.168.50.12
+  * Netmask: 255.255.255.248
+  * Default Gateway: 192.168.50.10
+  * DNS: 192.168.50.11
+* wks2-mbs:
+  * IP: 192.168.50.13
+  * Netmask: 255.255.255.248
+  * Default Gateway: 192.168.50.10
+  * DNS: 192.168.50.11
+
+---
+
+## SRV01 DNS manager
+* Select DNS tab in server manager
+  * select DNS manager
+  * forward lookup zone -> mbs.local -> new host (A or AAAA) -> 
+    * name: vyos
+    * ip address: 192.168.50.10
+    * uncheck then recheck "create associated pointer record" 
