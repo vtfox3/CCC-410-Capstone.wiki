@@ -28,18 +28,33 @@ set zone-policy zone LAN interface eth1
 
 ## NAT rules
 
+==LAN to WAN==
 
 set nat source rule 10 description “NAT FROM LAN to WAN”
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 192.168.50.0/29
 set nat source rule 10 translation address masquerade
 
+==WAN to LAN==
+
+set nat source rule 15 description “NAT FROM WAN to LAN”
+set nat source rule 15 outbound-interface eth0
+set nat source rule 15 source address 10.0.17.0/24
+set nat source rule 15 translation address masquerade
+
 -----------------
 
 ## DNS rules
 
+==LAN to WAN==
+
 set service dns forwarding listen-address 192.168.50.11
 set service dns forwarding allow-from 192.168.50.0/29
+
+==WAN to LAN==
+
+set service DNS forwarding listen-address 10.0.17.96
+set service DNS forwarding allow-from 10.0.17.0/24
 
 -----------------
 
