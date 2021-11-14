@@ -124,6 +124,19 @@ AND I've run into my [FIRST ISSUE](https://github.com/vtfox3/CCC-410-Capstone/is
 * Select DNS tab in server manager
   * select DNS manager
   * forward lookup zone -> mbs.local -> new host (A or AAAA) -> 
+    
     * name: vyos
     * ip address: 192.168.50.10
     * uncheck then recheck "create associated pointer record" 
+    
+    * name: srv01
+    * ip address: 192.168.50.11
+    * uncheck then recheck "create associated pointer record"
+
+    * name: wks1-mbs
+    * ip address: 192.168.50.12
+    * uncheck then recheck "create associated pointer record"
+
+    * name: wks2-mbs
+    * ip address: 192.168.50.13
+    * uncheck then recheck "create associated pointer record"
