@@ -77,6 +77,14 @@ set firewall name WAN-to-LAN rule 1 state established enable
 set zone-policy zone WAN from LAN firewall name LAN-to-WAN
 set zone-policy zone LAN from WAN firewall name WAN-to-LAN
 
+---
+
+## DNS
+
+set system name-server 192.168.50.11
+
+---
+
 commit
 save
 ```
