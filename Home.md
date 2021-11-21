@@ -23,8 +23,7 @@ _These two ideas can be combined - document the work I do for the company I'm at
 
 ---
 
-## [[Abstract]]
+## [[Abstract, Problem, and Purpose]]
 
 ---
 
-### [[Problem and Purpose]]
