@@ -1,0 +1,1 @@
+When it comes to security of any form, your implementation is only as strong as the weakest link. In many instances that link ends up being very basic security practices such as password security. 
