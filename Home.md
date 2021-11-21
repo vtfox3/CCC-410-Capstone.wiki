@@ -22,3 +22,5 @@ _These two ideas can be combined - document the work I do for the company I'm at
 ### [[Design Project 2]]
 
 ---
+
+### [[Sample, Problem, and Purpose]]
