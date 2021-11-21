@@ -4,5 +4,5 @@ When it comes to security of any form, your implementation is only as strong as 
 Problem:  
 In many cases, small businesses with very few employees are up to industry standards when it comes to cybersecurity practices. Lots of businesses can scrape by in this regard, but certain industries just can't afford to _not_ have heightened security. Such industries include: any business with an online presence, any business that handles sensitive information, any business who's main income stream is internet based. The company I'm working with for my capstone project falls into all of these categories, and when I first took a look at their security practices I was amazed they'd made it this far. 
 
-Purpose:
-My goal with this capstone project is to use what I've learned so far to help buff up the security of the business I'm working with. 
+Purpose:  
+My goal with this capstone project is to use what I've learned so far to help buff up the security of the business I'm working with. This service project will help the company in compliance with HIPAA guidelines and in turn help protect the PHI of community members in our area. 
