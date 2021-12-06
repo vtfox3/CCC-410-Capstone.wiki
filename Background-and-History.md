@@ -1,0 +1,2 @@
+My entire project revolves around password security and the implementation of active directory within a business environment.   
+Password security has been used in computing since the very beginning, with the Compatible Time Sharing System (CTSS) being introduced in 1961 at MIT, which had a login command that requested a password as this was one of the first computers designed for use by multiple users. This was the birth of authentication as we know it. 
