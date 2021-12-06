@@ -15,6 +15,8 @@ _These two ideas can be combined - document the work I do for the company I'm at
 
 ### [[Abstract, Problem, and Purpose]]
 
+### [[Implementation Project Plan]]
+
 ---
 
 ## Design Projects
