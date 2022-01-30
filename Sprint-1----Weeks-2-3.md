@@ -8,5 +8,6 @@ Objectives:
 * Research best practices for managing vulns
 * Get to work on patching vulnerabilities!!
 
-Discrete Tasks: 
-Can be found [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
+Discrete Tasks:   
+Vulnerability Assessment  
+Tasks can be found [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
