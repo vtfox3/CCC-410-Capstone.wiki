@@ -3,7 +3,7 @@ This sprint seeks to wrap up previously unfinished tasks, but more importantly -
 
 Objectives: 
 * Run Vuln. assessment on network using tools in kali [refer to this](https://github.com/vtfox3/SEC-335/wiki)
-*
-*
+* Document findings for management
+* Research best practices for managing vulns
 *
 *
