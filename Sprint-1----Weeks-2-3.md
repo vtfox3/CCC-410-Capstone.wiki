@@ -2,7 +2,7 @@ Deliverable Statement:
 This sprint seeks to wrap up previously unfinished tasks, but more importantly - to conduct a vulnerability assessment and document findings in a way that is comprehensive to management. 
 
 Objectives: 
-* Run Vuln. assessment on network using tools in kali 
+* Run Vuln. assessment on network using tools in kali [refer to this](https://github.com/vtfox3/SEC-335/wiki)
 *
 *
 *
