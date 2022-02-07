@@ -1,0 +1,1 @@
+I was supposed to meet with my client at the end of this week, he was still unable to meet with me to conduct the vulnerability assessment. We're scheduled to meet Tuesday Feb 8. 
