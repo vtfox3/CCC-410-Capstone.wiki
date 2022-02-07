@@ -40,4 +40,5 @@ _These two ideas can be combined - document the work I do for the company I'm at
 ---
 
 ## Reflections:
-### [[Reflection Week 02]]
+### [[Reflection Week 02]]  
+### [[Reflection Week 03]]
