@@ -14,4 +14,4 @@ Tasks can be found [on Kanban board](https://github.com/vtfox3/CCC-410-Capstone/
 
 ---
 
-[[Documentation]]
+[[Sprint 1 Documentation]]
