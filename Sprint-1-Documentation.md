@@ -8,5 +8,10 @@
 
 My goal was to get all of this done much earlier but it looks like the VA will be happening very close to the end of Sprint 1. This means that the actual analysis and presentation to my client of the vulnerabilities that are found will have to happen during Sprint 2.
 
+---
+
+### Practice Vuln Assessment in test environment
+
+## Meeting with client / manager
 ## Lastpass
 * continued revising passwords used within LP to randomly generated ones
