@@ -12,7 +12,7 @@ My goal was to get all of this done much earlier but it looks like the VA will b
 
 ### Practice Vuln Assessment in test environment
 
-Ended up switching to Nikto:
+Ended up switching to [Nikto](https://cirt.net/Nikto2):
 1. To install - 
 * ``` sudo apt update && upgrade ```
 * ``` sudo apt install nikto ```
