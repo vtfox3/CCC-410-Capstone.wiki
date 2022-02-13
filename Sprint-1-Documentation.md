@@ -17,7 +17,7 @@ After messing around with burpsuite, I'll likely end up switching to [Nikto](htt
 * ``` sudo apt update && upgrade ```
 * ``` sudo apt install nikto ```
 2. To run:
-* ``` nikto -h ```
+* ``` nikto -h ``` - displays all commands and their functions, pretty easy to work from here
 
 Practiced with nikto and burpsuite on local environment (bridged from my kali box to my laptop, and on my home network). I will practice on the foster network at school before I conduct the vulnerability assessment (likely next weekend 2/19 - 2/20, assuming the meeting goes well and I'm able to back up computers in that timeframe)
 ## Meeting with client / manager
