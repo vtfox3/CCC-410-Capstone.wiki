@@ -18,7 +18,7 @@ Tasks can be found [on Kanban board](https://github.com/vtfox3/CCC-410-Capstone/
 
 ---
 
-[Final Reflection](https://github.com/vtfox3/CCC-410-Capstone/wiki/Reflection-Week-04)
+[Final Reflection](https://github.com/vtfox3/CCC-410-Capstone/wiki/Reflection-Week-04) - this is where all changes to this sprint are located
 
 ---
 
