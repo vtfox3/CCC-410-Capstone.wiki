@@ -12,6 +12,13 @@ My goal was to get all of this done much earlier but it looks like the VA will b
 
 ### Practice Vuln Assessment in test environment
 
+Ended up switching to Nikto:
+1. To install - 
+* ``` sudo apt update && upgrade ```
+* ``` sudo apt install nikto ```
+2. To run -
+* ``` nikto -h ```
+
 ## Meeting with client / manager
 ## Lastpass
 * continued revising passwords used within LP to randomly generated ones
