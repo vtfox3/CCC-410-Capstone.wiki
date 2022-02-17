@@ -37,7 +37,7 @@ _These two ideas can be combined - document the work I do for the company I'm at
 ## Sprints:
 ### [[Sprint 1 -- Weeks 2-4]]
 ### [[Sprint 2 -- Weeks 5-7]]
-### [[
+### [[Sprint 3 -- Weeks 8-10]]
 
 ---
 
