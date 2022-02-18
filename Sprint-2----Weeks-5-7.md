@@ -1,4 +1,4 @@
-## [[Deliverable Statement]]
+## Deliverable Statement:
 
 ## Vulnerability Assessment:
 ### [[Contract]]
