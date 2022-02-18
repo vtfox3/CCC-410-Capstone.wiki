@@ -7,7 +7,7 @@ Objectives:
 * Practice for VA on foster and personal networks. Document potential issues, and make notes for myself.
 * Conduct VA, targeting each machine one at a time during weekends so as not to disturb office + add buffer time in case something goes wrong
 
-Discrete Tasks located [here]()
+Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
  
 ## Vulnerability Assessment:
 ### [[Contract]]
