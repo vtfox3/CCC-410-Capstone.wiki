@@ -9,7 +9,14 @@ Objectives:
 
 Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
  
-## Vulnerability Assessment:
-### [[Contract]]
+---
+
+## Vulnerability Assessment Documentation:
 ### [[Running First VA on PC6]]
 ### [[Nessus Scans]]
+
+---
+
+[[Sprint 2 Reflection]]
+
+### [[Contract]]
