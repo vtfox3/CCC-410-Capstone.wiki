@@ -17,6 +17,6 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 
 ---
 
-[[Reflection Week 07]]
+### [[Reflection Week 07]]
 
 ### [[Contract]]
