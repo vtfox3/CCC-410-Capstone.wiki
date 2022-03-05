@@ -8,7 +8,11 @@ Objectives:
 * Conduct VA, targeting each machine one at a time during weekends so as not to disturb office + add buffer time in case something goes wrong
 
 Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
+
+---
  
+[Google Drive Video](https://drive.google.com/drive/folders/1hCATnUMLZmVMAM-QJK6-FsCqcp4FaJo3)
+
 ---
 
 ## Vulnerability Assessment Documentation:
@@ -19,5 +23,7 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 ---
 
 ### [[Reflection Week 07]]
+
+---
 
 ### [[Contract]]
