@@ -1,5 +1,7 @@
 ## End of Sprint 2 Reflection:
 
+What I've accomplished:
+Quickly realized burp suite and nikto will not provide any important information, so I ended up using Nessus to scan. 
 
 
 ---
