@@ -14,7 +14,7 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 ## Vulnerability Assessment Documentation:
 ### [[Running First VA on PC6]]
 ### [[Nessus Scans]]
-
+[Google Doc](https://docs.google.com/document/d/1WQwrHQ2IAmUxpb1PWmRuahK3o6v8RReDMc4swKKub5M/edit)
 ---
 
 ### [[Reflection Week 07]]
