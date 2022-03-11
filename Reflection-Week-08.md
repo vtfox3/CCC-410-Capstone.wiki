@@ -1,3 +1,3 @@
-This was a busy week with studying and midterms, so I wasn't able to get anything done in the office since last weekend. I do have a solid plan for the coming weeks, I'll be going in to the office to finish up using Nessus this weekend.
-I didn't have any issues with the 0 tasks I completed this week :)
+This was a busy week with studying and midterms, so I wasn't able to get anything done in the office since last weekend. I do have a solid plan for the coming weeks, I'll be going in to the office to finish up using Nessus this weekend.  
+I didn't have any issues with the 0 tasks I completed this week :)  
 I'm looking forward to meeting with my client to discuss my findings and how we can strengthen the security of the business. 
