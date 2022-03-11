@@ -10,6 +10,6 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 
 ---
  
-[Google Drive Video](https://drive.google.com/drive/folders/1XwtgtbiOCBov4TRCluIYQSYuwKb_kndu)
+[Google Drive Video](https://drive.google.com/drive/folders/1BPlCpG0bxvuunqeKeszD75z_STKZ5o9s)
 
 ## Continuing VA
