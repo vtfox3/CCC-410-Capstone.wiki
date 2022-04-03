@@ -1,5 +1,5 @@
 # Welcome to James Fox's Capstone wiki!
-Before hopping in, take a look at my project [README](https://github.com/vtfox3/CCC-410-Capstone/blob/d75014c4426f3a46915aa60e7f4821165a4dc802/README.md)
+Before hopping in, take a look at my project [README](https://github.com/vtfox3/CCC-410-Capstone/blob/d75014c4426f3a46915aa60e7f4821165a4dc802/README.md)  
 [[References]]
 
 ## Capstone Topic Ideas
