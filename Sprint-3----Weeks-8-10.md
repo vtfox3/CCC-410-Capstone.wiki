@@ -23,7 +23,7 @@ I wasn't able to complete my scans thanks to issues with Nessus. At least it was
 
 ---
 
-Next Sprint:
+## Next Sprint:
 Sprint 4 will consist of the following:
 * FIX NESSUS
 * Finish scans of the last two most vital machines
