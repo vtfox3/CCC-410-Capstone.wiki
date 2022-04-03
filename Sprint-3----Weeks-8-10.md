@@ -14,6 +14,8 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 
 ## Continuing VA
 
+Scanned PC 4 and 3 with similar results to 5 and 6. Maximum of two orange alerts and no reds, which is very good! Went back the next day and Nessus stopped working. I get the "your Nessus license expired" error even after completely wiping my machine and getting a new key. I'll have to burn that machine and spin up a new one at the beginning of sprint 4 so I can get this done before meeting with my client. 
+
 ---
 
 ### [[Reflection Week 10]]
