@@ -1,0 +1,3 @@
+Due to scheduling conflicts this week, I was unable to meet with my client to discuss my findings when conducting the vulnerability assessment. There were shockingly few vulnerabilities actually flagged by Nessus across the network, which is by no means a bad thing. 
+
+My Nessus free trial expired before I was able to scan the last two PC's (the highest priority ones) and so far I've been unable to get my free trial #2 credentials to be accessible on my kali VM, even after completely uninstalling Nessus from the box. 
