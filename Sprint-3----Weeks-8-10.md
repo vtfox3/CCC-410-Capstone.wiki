@@ -18,6 +18,21 @@ Scanned PC 4 and 3 with similar results to 5 and 6. Maximum of two orange alerts
 
 ---
 
+## Unmet goals:
+I wasn't able to complete my scans thanks to issues with Nessus. At least it was issues on my end, and not on my client's end. I also wasn't able to meet with my client before the end of the sprint due to scheduling conflicts, a lot happened for me on the week of 4/4/22.
+
+---
+
+Next Sprint:
+Sprint 4 will consist of the following:
+* FIX NESSUS
+* Finish scans of the last two most vital machines
+* Meet with client
+* Patch any vulns (this will likely consist of very few based on the data I have as of now)
+* Begin implementing CIS Benchmark configs for Windows and MS365
+
+--
+
 ### [[Reflection Week 10]]
 
 ---
