@@ -33,6 +33,11 @@ Sprint 4 will consist of the following:
 
 --
 
+## Adjustments made to project:
+1) Goal timeframes will just be shifted by 1-2 weeks
+
+---
+
 ### [[Reflection Week 10]]
 
 ---
