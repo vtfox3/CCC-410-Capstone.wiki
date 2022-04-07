@@ -1,0 +1,14 @@
+Deliverable Statement: Sprint 4 will conclude all unfinished work. This will mostly consist of wrapping up documentation so MBS can use my work in the case of an audit, and potentially as part of their marketing strategy. Demonstrating their security practices looks good to customers. The last thing I plan to do is configuring their 365 account in accordance to CIS Benchmarks.
+
+Objectives:
+* 
+
+Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/projects/1)
+
+---
+ 
+[Google Drive Video](https://drive.google.com/drive/folders/1BPlCpG0bxvuunqeKeszD75z_STKZ5o9s)  
+[Google Drive Presentation](https://docs.google.com/presentation/d/1DUyov8H4PE86Wkr_ZYh3hI2QCdzHxjV-CqrfU8RgiHo/edit#slide=id.p)
+
+---
+
