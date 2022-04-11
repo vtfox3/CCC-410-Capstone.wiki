@@ -1,0 +1,1 @@
+I've met with my client for the last time. I'll be spending these final few weeks compiling my findings into easily digestible info packets that can be used in marketing and in the case of audits. If I have time I'll do some CIS Benchmark configs but their setups are pretty well configured from what I've seen.
