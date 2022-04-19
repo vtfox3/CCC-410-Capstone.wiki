@@ -2,3 +2,5 @@ Winding down my project, I'm done with all technical aspects. Now I'm just docum
 
 * Met with my capstone professor on 4/18
 * Started compiling my documentation and formatting it to be business-ready
+* No issues this week
+* This is it, the end of the road for my capstone project
