@@ -1,0 +1,1 @@
+This final week pretty much wrapping up my documentation and creating my final presentation for my capstone. I haven't had any issues, nor have I really gained any skills. It feels good to get this project finished :)
