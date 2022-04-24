@@ -14,3 +14,6 @@ Discrete Tasks located [here](https://github.com/vtfox3/CCC-410-Capstone/project
 ---
 
 [Documentation](https://docs.google.com/document/d/1WTUJmkeHPncDzBndmbXkWbKXKttlToNoh5eA-kjqq_o/edit?usp=sharing)
+
+---
+
